@@ -43,7 +43,7 @@ jobs:
 
       - name: Build with QQ channel
         run: |
-          cargo build --release --target ${{ env.TARGET }} --features channel-qq
+          cargo build --release --target ${{ env.TARGET }} --features channel-qq,tools-external
           cp target/${{ env.TARGET }}/release/zeroclaw zeroclaw-qq-${{ env.TARGET }}
 
       - name: Upload artifact
